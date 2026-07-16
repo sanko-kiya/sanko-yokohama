@@ -1,0 +1,61 @@
+*{
+    margin:0;
+    padding:0;
+}
+.box1{
+    width: 210px;
+    height: 180px;
+    background-color: #333;
+}
+.box2{
+    width: 100vw;
+    height: 100px;
+    background-color: aquamarine;
+}
+.box3{
+    width: 70vw;
+    height: 400px;
+    background-color: blueviolet;
+}
+.box4{
+    width: 30vw;
+    height: 400px;
+    background-color: rgb(34, 171, 25);
+}
+.boxA{
+    display: flex;
+}
+
+section{
+    width: 100vw;
+    height: 100vh;
+}
+#top{
+    background-color: rgb(76, 133, 22);
+}
+#works{
+    background-color: brown;
+}
+#contact{
+    background-color: cadetblue;
+}
+.photoBox div{
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+    margin: 20px;
+}
+.photoBox {
+    display: flex;
+    flex-wrap: wrap;
+}
+.bt {
+    width: 300px;
+    height: 200px;
+    background-color: rgb(130, 189, 10);
+}
+.bt:hover{
+    background-color: brown;
+    width: 600px;
+    transition: 3s;
+}
