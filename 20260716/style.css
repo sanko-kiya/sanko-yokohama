@@ -59,3 +59,12 @@ section{
     width: 600px;
     transition: 3s;
 }
+.boxZ{
+    width: 200px;
+    height: 200px;
+    background-color: chocolate;
+}
+.ac{
+    background-color: black;
+    transition: 1s;
+}
